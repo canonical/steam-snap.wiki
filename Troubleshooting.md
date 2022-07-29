@@ -12,6 +12,8 @@ snap refresh steam --beta
 snap refresh steam --edge
 ```
 
+This branch is synced with the `main` branch of this repository at a regular interval.
+
 ## Check Version/Branch
 
 ```shell
