@@ -1,0 +1,84 @@
+***Terms***
+
+__Native__: a *native* game is a game that runs on Linux *without any* compatibility libraries like Proton. This generally means the game developer specifically built a version of the game for Linux systems and is usually the "best" form of the game.
+
+[__Proton__][8]: Proton is a compatibility layer, made by Valve, for Steam on Linux that emulates a Windows environment using tools like [Wine][9]. Proton allows Windows-exclusive games to run on Linux systems. You can force native games to use Proton instead, but generally native is better if available.
+
+# What games can I play?
+
+[Steam Deck verified games][4] are verified by Valve to work on the Steam Deck (Linux-based) and should work on desktop Linux distributions.
+
+[ProtonDB][3] is a great resource for finding community information about specific games and their playability.
+
+To filter your own library, go to your Steam Library tab and click the penguin ([Tux][7]) to show games that run on Linux. Alternatively, click the *advanced filtering options* button, expand the drop-down under *Hardware Support*, and choose a level of verification level of games to filter by.
+
+# How do I use Steam Play / Proton?
+
+## Enable Proton Globally
+
+`Steam > Settings > Steam Play`
+
+Enabling Steam Play will automatically download Proton compatibility libraries for non-native games.
+
+'Enable Steam Play for supported titles' enables compatibility tools for games verified by Valve to work well on Linux.
+
+'Enable Steam Play for all other titles' enables compatibility tools for *all* non-native games in your library. Unsupported titles greatly vary in functionality, check [ProtonDB][3] for more info on specific games.
+
+## Enable Proton Individually
+
+`Right click the game > Properties > Compatibility > Check 'Force the use of...' > Choose a Proton version`
+
+*Note: it is not always beneficial to use Proton; some games run natively on Linux without compatibility tools. Additionally, check [ProtonDB][3] for Linux supported games and tips on running.*
+
+## How do I know if the game is a Native or Proton game?
+
+[ProtonDB][3] will show 'Native' if the game is a native game, otherwise it is a Proton game.
+
+Additionally, disabling Steam Play entirely will then only then allow you to install/play native games.
+
+# How do I use my dedicated GPU?
+
+## NVIDIA
+
+### Enabling a graphics card
+
+Switch between graphics modes with `sudo prime-select <mode>` and reboot. For games to use your graphics card, `prime-select` should be set to `nvidia` or `on-demand`. Show your current graphics mode with `sudo prime-select query`. *Note: exclusively using a discrete graphics card (`nvidia` option) will use more power than normal.*
+
+### GPU stats
+
+To view programs using your GPU as well as power usage and other information, run `nvidia-smi`. If a game is correctly using your GPU, a listing should appear in `nvidia-smi` after it has started running.
+
+## What GPU do I have?
+
+Usually you can find what kind of GPUs your computer has by running
+
+```shell
+lspci | grep VGA
+```
+
+# What version am I using?
+
+## Steam Snap Revision
+
+```shell
+snap info steam
+```
+Your *revision* is the number at the end by `installed:` in parenthesis.
+
+## snapd Revision
+
+```shell
+snap info snapd
+```
+Your *revision* is the number at the end by `installed:` in parenthesis.
+
+
+[1]: https://store.steampowered.com/about/
+[2]: https://docs.snapcraft.io/snapcraft-overview
+[3]: https://www.protondb.com/
+[4]: https://store.steampowered.com/greatondeck
+[5]: https://github.com/canonical/steam-snap/issues
+[6]: https://github.com/canonical/steam-snap/issues/new/choose
+[7]: https://en.wikipedia.org/wiki/Tux_(mascot)
+[8]: https://wiki.archlinux.org/title/HiDPI#Steam
+[9]: https://github.com/canonical/steam-snap/pull/34
