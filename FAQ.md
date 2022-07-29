@@ -2,7 +2,7 @@
 
 __Native__: a *native* game is a game that runs on Linux *without any* compatibility libraries like Proton. This generally means the game developer specifically built a version of the game for Linux systems and is usually the "best" form of the game.
 
-[__Proton__][8]: Proton is a compatibility layer, made by Valve, for Steam on Linux that emulates a Windows environment using tools like [Wine][9]. Proton allows Windows-exclusive games to run on Linux systems. You can force native games to use Proton instead, but generally native is better if available.
+[__Proton__][19]: Proton is a compatibility layer, made by Valve, for Steam on Linux that emulates a Windows environment using tools like [Wine][11]. Proton allows Windows-exclusive games to run on Linux systems. You can force native games to use Proton instead, but generally native is better if available.
 
 # What games can I play?
 
@@ -82,3 +82,5 @@ Your *revision* is the number at the end by `installed:` in parenthesis.
 [7]: https://en.wikipedia.org/wiki/Tux_(mascot)
 [8]: https://wiki.archlinux.org/title/HiDPI#Steam
 [9]: https://github.com/canonical/steam-snap/pull/34
+[10]: https://github.com/ValveSoftware/Proton
+[11]: https://www.winehq.org/
