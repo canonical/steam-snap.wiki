@@ -20,6 +20,8 @@ snap info steam
 
 # View Logs
 
+## Steam/Game Logs
+
 Run Steam with
 
 ```shell
@@ -27,6 +29,14 @@ snap run steam
 ```
     
 Steam and game-related logs will be displayed in the same terminal window.
+
+## Kernel Logs
+
+```shell
+sudo dmesg
+```
+
+Particularly, lines with `apparmor="DENIED"` are most useful.
 
 # View Snap Directories
 
@@ -44,7 +54,7 @@ With PR [#34][9], Steam should correctly display cursors at their right size (an
 
 The [Arch wiki][8] also has some information regarding Steam and HiDPI issues.
 
-# Issues
+# Opening Issues
 
 Check [existing issues][5] for information regarding any issue you may have first. If nothing exists, open a new issue describing your problem [here][6]. Helpful information to include would be your Steam snap and Snapd versions, Proton version(s), system/GPU information, and any relevant logs.
 
