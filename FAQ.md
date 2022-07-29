@@ -2,7 +2,7 @@
 
 __Native__: a *native* game is a game that runs on Linux *without any* compatibility libraries like Proton. This generally means the game developer specifically built a version of the game for Linux systems and is usually the "best" form of the game.
 
-[__Proton__][19]: Proton is a compatibility layer, made by Valve, for Steam on Linux that emulates a Windows environment using tools like [Wine][11]. Proton allows Windows-exclusive games to run on Linux systems. You can force native games to use Proton instead, but generally native is better if available.
+[__Proton__][10]: Proton is a compatibility layer, made by Valve, for Steam on Linux that emulates a Windows environment using tools like [Wine][11]. Proton allows Windows-exclusive games to run on Linux systems. You can force native games to use Proton instead, but generally native is better if available.
 
 # What games can I play?
 
