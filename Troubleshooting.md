@@ -1,3 +1,17 @@
+# Troubleshooting Specific Games
+
+Check [ProtonDB][3] to see if your game *should* work based on other's input. Other information and tips are also sometimes posted by other users.
+
+You can also check the [PC Gaming Wiki][10] for information on game compatibility, local and cloud game files, and system support.
+
+**Temporary Workarounds (not solutions)**:
+
+If you can't run a Native game, try forcing Proton Experimental.
+
+If you can't run a game installed in another storage device, try installing the game on the default storage device instead.
+
+If you can't run a game with your dedicated GPU and have an integrated GPU, try using your integrated GPU.
+
 # Switch/Update Branch
 
 ## Beta (recommended)
@@ -88,3 +102,4 @@ Run `snap refresh steam --amend` to switch to a verified branch.
 [7]: https://en.wikipedia.org/wiki/Tux_(mascot)
 [8]: https://wiki.archlinux.org/title/HiDPI#Steam
 [9]: https://github.com/canonical/steam-snap/pull/34
+[10]: https://www.pcgamingwiki.com/wiki
