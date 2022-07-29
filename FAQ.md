@@ -10,7 +10,7 @@ __Native__: a *native* game is a game that runs on Linux *without any* compatibi
 
 [ProtonDB][3] is a great resource for finding community information about specific games and their playability.
 
-To filter your own library, go to your Steam Library tab and click the penguin ([Tux][7]) to show games that run on Linux. Alternatively, click the *advanced filtering options* button, expand the drop-down under *Hardware Support*, and choose a level of verification to filter by.
+To filter your own library (by *Steam Deck Verification*), go to your Steam Library tab and click the penguin ([Tux][7]) to show games that run on Linux. Alternatively, click the *advanced filtering options* button, expand the drop-down under *Hardware Support*, and choose a level of verification to filter by.
 
 # How do I use Steam Play / Proton?
 
