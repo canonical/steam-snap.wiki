@@ -43,7 +43,7 @@ Run Steam with
 ```shell
 snap run steam
 ```
-    
+
 Steam and game-related logs will be displayed in the same terminal window.
 
 ## Kernel Logs
@@ -60,7 +60,7 @@ Particularly, lines with `apparmor="DENIED"` are most useful.
 snap run --shell steam
 ```
 
-Then, run `cd $SNAP` as most directories you want will be here. Other useful directories may be listed in `env`.
+Then, run `cd $SNAP` as most directories you want will be here. Other useful directories may be listed in `env`. Type `exit` or `ctl+D` to exit.
 
 # HiDPI
 
