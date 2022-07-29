@@ -14,11 +14,13 @@ To filter your own library, go to your Steam Library tab and click the penguin (
 
 # How do I use Steam Play / Proton?
 
+*Proton/Steam Play isn't always necessary, if the game installs and runs without Proton, it is native and likely works the best without Proton.*
+
 ## Enable Proton Globally
 
 `Steam > Settings > Steam Play`
 
-Enabling Steam Play will automatically download Proton compatibility libraries for non-native games.
+Enabling Steam Play will automatically download Proton compatibility libraries for non-native games. If left disabled, only Native games can be installed and played.
 
 'Enable Steam Play for supported titles' enables compatibility tools for games verified by Valve to work well on Linux.
 
@@ -27,8 +29,6 @@ Enabling Steam Play will automatically download Proton compatibility libraries f
 ## Enable Proton Individually
 
 `Right click the game > Properties > Compatibility > Check 'Force the use of...' > Choose a Proton version`
-
-*Note: it is not always beneficial to use Proton; some games run natively on Linux without compatibility tools. Additionally, check [ProtonDB][3] for Linux supported games and tips on running.*
 
 ## How do I know if the game is a Native or Proton game?
 
