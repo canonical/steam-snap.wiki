@@ -70,7 +70,7 @@ means I have an integrated Intel graphics card (UHD Graphics 630) that is includ
 ```shell
 snap info steam
 ```
-Your *revision* is the number at the end by `installed:` in parenthesis.
+Your *revision* is the number at the end by `installed:` in parenthesis. For example, `installed:          1.0.0.74            (39) 371MB -` means 39 is my revision.
 
 ## snapd Revision
 
