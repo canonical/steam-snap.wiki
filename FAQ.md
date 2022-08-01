@@ -56,6 +56,13 @@ Usually you can find what kind of GPUs your computer has by running
 lspci | grep VGA
 ```
 
+For example,
+```shell
+00:02.0 VGA compatible controller: Intel Corporation CoffeeLake-H GT2 [UHD Graphics 630] (rev 02)
+01:00.0 VGA compatible controller: NVIDIA Corporation TU117M [GeForce GTX 1650 Mobile / Max-Q] (rev a1)
+```
+means I have an integrated Intel graphics card (UHD Graphics 630) that is included with my CPU, as well as a discrete/dedicated NVIDIA graphics card (GTX 1650).
+
 # What version am I using?
 
 ## Steam Snap Revision
