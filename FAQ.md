@@ -63,6 +63,10 @@ For example,
 ```
 means I have an integrated Intel graphics card (UHD Graphics 630) that is included with my CPU, as well as a discrete/dedicated NVIDIA graphics card (GTX 1650).
 
+# How do I update Steam/snapd?
+
+Steam will update itself like it normally does. If the Steam *Snap* is updated, the Snap will be updated automatically. However, you can force an update immediately by running `snap refresh <snap> [--branch]`. For example, `snap refresh steam --beta` or `snap refresh steam --edge` for the latest builds.
+
 # What version am I using?
 
 ## Steam Snap Revision
