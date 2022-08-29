@@ -1,4 +1,4 @@
-***Terms***
+**Terms**
 
 __Native__: a *native* game is a game that runs on Linux *without any* compatibility libraries like Proton. This generally means the game developer specifically built a version of the game for Linux systems and is usually the "best" form of the game.
 
