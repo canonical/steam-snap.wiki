@@ -26,6 +26,8 @@ Enabling Steam Play will automatically download Proton compatibility libraries f
 
 'Enable Steam Play for all other titles' enables compatibility tools for *all* non-native games in your library. Unsupported titles greatly vary in functionality, check [ProtonDB][3] for more info on specific games.
 
+<img src="https://user-images.githubusercontent.com/101582426/195439774-c6ee0596-f0ed-4e68-948f-d04ab6162d27.png" width="50%" />
+
 ## Enable Proton Individually
 
 `Right click the game > Properties > Compatibility > Check 'Force the use of...' > Choose a Proton version`
