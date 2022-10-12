@@ -62,6 +62,10 @@ snap run --shell steam
 
 Then, run `cd $SNAP` as most directories you want will be here. Other useful directories may be listed in `env`. Type `exit` or `ctl+D` to exit.
 
+# Launch Options
+
+You can modify the launch options for a specific game by right clicking the game in your library > Properties > Launch Options. Any options should end with `%command%`.
+
 # HiDPI
 
 Enable HiDPI support in the client by going to `Steam > Settings > Interface` and check *Enlarge text and icons based on monitor size*. Then, restart Steam for the changes to take effect.
