@@ -87,7 +87,7 @@ snap run --shell steam
 ```shell
 steamreport <game-name-here>
 ```
-4. A browser widow should open to a new post on the [Game Reports](https://github.com/canonical/steam-snap/discussions/categories/game-reports) discussion category. If you have any additional logs, paste them at the end of the post; any additional details you can provide can be helpful. If a post for your game already exists, consider adding your information as a comment on the existing post instead of creating a new one.
+4. A browser widow should open to a new post on the [Game Reports](https://github.com/canonical/steam-snap/discussions/categories/game-reports) discussion category. If you have any additional logs, paste them at the end of the post; any additional details you can provide can be helpful. If a post for your game already exists, consider adding your information as a comment on the existing post instead of creating a new one. Feel free to add workarounds and your individual investigations to these threads as well.
 
 *If your game report warrants a new [issue](https://github.com/canonical/steam-snap/issues), we may open one on your behalf.*
 
