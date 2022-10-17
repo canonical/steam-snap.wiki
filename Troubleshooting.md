@@ -90,11 +90,11 @@ steamreport <game-name-here>
 ```
 4. A browser window should open to a new post on the [Game Reports](https://github.com/canonical/steam-snap/discussions/categories/game-reports) discussion category. If you have any additional logs, paste them at the end of the post; any additional details you can provide can be helpful. If a post for your game already exists, consider adding your information as a comment on the existing post instead of creating a new one. Feel free to add workarounds and your individual investigations to these threads as well.
 
-*If your game report warrants a new [issue](https://github.com/canonical/steam-snap/issues), we may open one on your behalf.*
+*NOTE: This is NOT a replacement for [issues][issues]. Instead, discussion posts are a way to communicate a game's functionality with your setup and troubleshoot with other users. If the game, your setup, or other users' setups expose a new problem, an issue will be opened. This is to reduce issue clutter, since similar issues may span multiple games.*
 
 # Opening Issues
 
-Check [existing issues][5] for information regarding any issue you may have first. If nothing exists, open a new issue describing your problem [here][6]. Helpful information to include would be your Steam Snap and snapd versions, Proton version(s), system/GPU information, and any relevant logs.
+Check [existing issues][issues] for information regarding any issue you may have first. If nothing exists, open a new issue describing your problem [here][6]. Helpful information to include would be your Steam Snap and snapd versions, Proton version(s), system/GPU information, and any relevant logs.
 
 # Using Unverified Builds
 
@@ -119,9 +119,9 @@ Run `snap refresh steam --amend` to switch to a verified branch.
 [2]: https://docs.snapcraft.io/snapcraft-overview
 [3]: https://www.protondb.com/
 [4]: https://store.steampowered.com/greatondeck
-[5]: https://github.com/canonical/steam-snap/issues
 [6]: https://github.com/canonical/steam-snap/issues/new/choose
 [7]: https://en.wikipedia.org/wiki/Tux_(mascot)
 [8]: https://wiki.archlinux.org/title/HiDPI#Steam
 [9]: https://github.com/canonical/steam-snap/pull/34
 [10]: https://www.pcgamingwiki.com/wiki
+[issues]: https://github.com/canonical/steam-snap/issues
