@@ -74,6 +74,23 @@ With PR [#34][9], Steam should correctly display cursors at their right size (an
 
 The [Arch wiki][8] also has some information regarding Steam and HiDPI issues.
 
+# Submitting Game Report
+
+Games will often face unique issues, which is why it may be useful to report individual games to us for review. The [steamreport](https://github.com/canonical/steam-snap/tree/steamreport) branch of the Snap (to be merged into edge/beta) has a script to automatically collect some system data and open a new discussion post for the game. To use it, follow the steps below:
+
+1. Open a terminal window
+2. Enter the Snap's shell environment
+```shell
+snap run --shell steam
+```
+3. Run the `steamreport` script
+```shell
+steamreport <game-name-here>
+```
+4. A browser widow should open to a new post on the [Game Reports](https://github.com/canonical/steam-snap/discussions/categories/game-reports) discussion category. If you have any additional logs, paste them at the end of the post; any additional details you can provide can be helpful. If a post for your game already exists, consider adding your information as a comment on the existing post instead of creating a new one.
+
+*If your game report warrants a new [issue](https://github.com/canonical/steam-snap/issues), we may open one on your behalf.*
+
 # Opening Issues
 
 Check [existing issues][5] for information regarding any issue you may have first. If nothing exists, open a new issue describing your problem [here][6]. Helpful information to include would be your Steam snap and Snapd versions, Proton version(s), system/GPU information, and any relevant logs.
