@@ -64,7 +64,7 @@ Then, run `cd $SNAP` as most directories you want will be here. Other useful dir
 
 # Launch Options
 
-You can modify the launch options for a specific game by right clicking the game in your library > Properties > Launch Options. Any options should end with `%command%`.
+You can modify the launch options for a specific game by right-clicking the game in your library > Properties > Launch Options. Any options should end with `%command%`.
 
 # HiDPI
 
@@ -88,18 +88,18 @@ snap run --shell steam
 ```shell
 steamreport <game-name-here>
 ```
-4. A browser widow should open to a new post on the [Game Reports](https://github.com/canonical/steam-snap/discussions/categories/game-reports) discussion category. If you have any additional logs, paste them at the end of the post; any additional details you can provide can be helpful. If a post for your game already exists, consider adding your information as a comment on the existing post instead of creating a new one. Feel free to add workarounds and your individual investigations to these threads as well.
+4. A browser window should open to a new post on the [Game Reports](https://github.com/canonical/steam-snap/discussions/categories/game-reports) discussion category. If you have any additional logs, paste them at the end of the post; any additional details you can provide can be helpful. If a post for your game already exists, consider adding your information as a comment on the existing post instead of creating a new one. Feel free to add workarounds and your individual investigations to these threads as well.
 
 *If your game report warrants a new [issue](https://github.com/canonical/steam-snap/issues), we may open one on your behalf.*
 
 # Opening Issues
 
-Check [existing issues][5] for information regarding any issue you may have first. If nothing exists, open a new issue describing your problem [here][6]. Helpful information to include would be your Steam snap and Snapd versions, Proton version(s), system/GPU information, and any relevant logs.
+Check [existing issues][5] for information regarding any issue you may have first. If nothing exists, open a new issue describing your problem [here][6]. Helpful information to include would be your Steam Snap and snapd versions, Proton version(s), system/GPU information, and any relevant logs.
 
 # Using Unverified Builds
 
 ***Unverified builds are UNTESTED and may not be stable.**  
-You probably shouldn't be doing this unless recommended to or are testing a specific fix. **Always** revert back to a verified branch afterwards.*
+You probably shouldn't be doing this unless recommended to or are testing a specific fix. **Always** revert to a verified branch afterwards.*
 
 ## Installing
 
@@ -111,7 +111,7 @@ Now, run Steam as usual with `snap run steam`.
 
 ## Revert to Verified
 
-After testing the change, you need to revert back to a verified branch to get regular updates again.
+After testing the change, you need to revert to a verified branch to get regular updates again.
 
 Run `snap refresh steam --amend` to switch to a verified branch.
 
