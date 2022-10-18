@@ -83,6 +83,7 @@ Individual games and setups will often face unique issues, which is why it may b
 ```shell
 snap run steam.report
 ```
+  - Run `snap run steam.report --no-submit` to just display the information gathered
   - *You may alternatively run `steamreport` from inside the Snap's shell environment.*
 3. A browser window should open to a new post on the [Game Reports](https://github.com/canonical/steam-snap/discussions/categories/game-reports) discussion category. If you have any additional logs, paste them at the end of the post; any additional details you can provide can be helpful. If a post for your game already exists, consider adding your information as a comment on the existing post instead of creating a new one. Feel free to add workarounds and your individual investigations to these threads as well.
 
