@@ -76,7 +76,7 @@ The [Arch wiki][8] also has some information regarding Steam and HiDPI issues.
 
 # Submitting a Steam Report
 
-Individual games and setups will often face unique issues, which is why it may be useful to report games/your setup to us for review. As of Snap revision 66 (currently in edge), a script in included to automatically collect some system data and open a new discussion post for reporting. To use it, follow the steps below:
+Individual games and setups will often face unique issues, which is why it may be useful to report games/your setup to us for review. As of Snap revision 66 (currently in edge), a script is included to automatically collect some system data and open a new discussion post for reporting. To use it, follow the steps below:
 
 1. Open a terminal window
 2. Make sure `system-observe` and `hardware-observe` are connected. **You only need to do this once**. Run both of the following:
