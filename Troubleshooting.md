@@ -56,6 +56,8 @@ To create a file with the output of a specific game, add the following to a game
 
 This will create a text file containing the game's output in `/home/$USER/snap/steam/common/game_log`.
 
+[*Credit to thatLeaflet.*](https://github.com/canonical/steam-snap/issues/49#issuecomment-1294286910)
+
 ## Kernel Logs
 
 ```shell
