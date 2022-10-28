@@ -46,6 +46,16 @@ snap run steam
 
 Steam and game-related logs will be displayed in the same terminal window.
 
+## Game Logs
+
+To create a file with the output of a specific game, add the following to a game's [Launch Options](#launch-options):
+
+```
+%command% > $HOME/game_log 2>&1
+```
+
+This will create a text file containing the game's output in `/home/$USER/snap/steam/common/game_log`.
+
 ## Kernel Logs
 
 ```shell
