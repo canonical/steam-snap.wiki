@@ -40,9 +40,14 @@ Additionally, disabling Steam Play entirely will then only then allow you to ins
 
 ## How do I use a custom Proton version?
 
-Custom Proton versions can be added to the Steam Snap by placing the folder in `~/snap/steam/common/.steam/root/compatibilitytools.d/`. You will need to have run Steam at least once, then create the `compatibilitytools.d` directory manually.
-
-Then, you should be able to select your custom version in the Proton version dropdown like normal.
+1. Run Steam at least once
+2. Create the `compatibilitytools.d` directory
+```shell
+mkdir -p ~/snap/steam/common/.steam/root/compatibilitytools.d
+```
+3. Extract custom Proton versions to the above directory
+  - For example, [proton-ge](https://github.com/GloriousEggroll/proton-ge-custom)
+4. Run Steam, and you should be able to select your custom version from the Proton version dropdown like normal
 
 # How do I use my dedicated GPU?
 
