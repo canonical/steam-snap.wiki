@@ -4,7 +4,7 @@ Check [ProtonDB][3] to see if your game *should* work based on other's input. Ot
 
 You can also check the [PC Gaming Wiki][10] for information on game compatibility, local and cloud game files, and system support.
 
-**Temporary Workarounds (not solutions)**:
+**Temporary Generic Workarounds (not solutions)**:
 
 If you can't run a Native game, try forcing Proton Experimental.
 
