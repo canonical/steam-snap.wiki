@@ -105,7 +105,7 @@ snap run steam.report
   - *You may alternatively run `steamreport` from inside the Snap's shell environment.*
 4. A browser window should open to a new post on the [Game Reports discussion category](https://github.com/canonical/steam-snap/discussions/categories/game-reports). If you have any additional logs, paste them at the end of the post; any additional details you can provide can be helpful. If a post for your game already exists, consider adding your information as a comment on the existing post instead of creating a new one. Feel free to add workarounds and your individual investigations to these threads as well.
 
-*NOTE: This is NOT a replacement for [issues][issues]. Instead, discussion posts are a way to communicate a game's functionality with your setup and troubleshoot with other users. If the game, your setup, or other users' setups expose a new problem, an issue will be opened. This is to reduce issue clutter, since similar issues may span multiple games.*
+*NOTE: This is NOT a replacement for [issues][issues]. Instead, discussion posts are a way to communicate a game's functionality with your setup and troubleshoot with other users. If the game, your setup, or other users' setups expose a new problem, an issue will be opened. This is to reduce issue clutter, and discuss workarounds to specific games.*
 
 # Opening Issues
 
