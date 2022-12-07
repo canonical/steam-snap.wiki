@@ -76,6 +76,16 @@ For example,
 ```
 means I have an integrated Intel graphics card (UHD Graphics 630) that is included with my CPU, as well as a discrete/dedicated NVIDIA graphics card (GTX 1650).
 
+# How do I use a different mesa/graphics version?
+
+As of the `gaming-graphics` branch (currently not publically available), the Steam Snap relies on the gaming-graphics-core22 snap for graphics packages (see `snap connections steam`). You may switch gaming-graphics-core22 to a different channel to use different versions of mesa and other graphics libraries.
+
+Currently, the channels are `oibaf-latest` (bleeding edge), `kisak-fresh` (new, but stable), and `kisak-turtle` (most stable). Switch between them with the following:
+
+```shell
+snap refresh gaming-graphics-core22 --channel <channel>
+```
+
 # How do I update Steam/snapd?
 
 Steam will update itself like it normally does. If the Steam *Snap* is updated, the Snap will be updated automatically. However, you can force an update immediately by running `snap refresh steam`.
