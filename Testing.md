@@ -1,4 +1,4 @@
-*The following steps assume you have successfully created a `steam_*.snap` with `snapcraft` and installed it with `snap install steam_*.snap --dangerous`.*
+*The following steps assume you have successfully created a `steam_*.snap` with `snapcraft` and installed it with `snap install steam_*.snap --dangerous`. This also assumes you have Steam Play (Proton) enabled for any game.*
 
 *Repeat the below steps on every combination of GPUs possible on your system. On hybrid systems, try in hybrid mode (both cards on and available) and dedicated GPU modes (single card on and available). [See the Wiki](https://github.com/canonical/steam-snap/wiki/FAQ#how-do-i-use-my-dedicated-gpu) for tips on switching graphics cards.*
 
@@ -32,6 +32,7 @@
     - [ ] `Alt-Tab` works and doesn't crash the game
     - [ ] Can be played properly
 - [ ] Go to `Steam > Settings > Downloads > Steam Library Folders`. Ensure you can add additional locations on the same disk, and locations on external disks. Also ensure you can install a game in each location.
+- [ ] Switch to non-English keyboard (ex. Russian). Ensure you can type non-English characters into the Steam client.
 
 # Games
 
@@ -45,9 +46,9 @@ The following is a list of *free* games using various engines and varying Linux 
 
 | Game | Native/Proton | Engine | Link |
 |------|---------------|--------|------|
+| Team Fortress 2 | Native | Source | https://store.steampowered.com/app/440 |
 | Floating Point | Native | Unity | https://store.steampowered.com/app/302380 |
 | Life is Strange - Episode 1 | Native | Unreal | https://store.steampowered.com/app/319630 |
-| Team Fortress 2 | Native | Source | https://store.steampowered.com/app/440 |
 | Rocket Bots | Native | Godot | https://store.steampowered.com/app/1359160 |
 | - | Native | CRYENGINE | - |
 | - | Native | GameMaker | - |
@@ -66,7 +67,7 @@ The following is a list of *free* games using various engines and varying Linux 
 
 | Game | Native/Proton | Engine | Link |
 |------|---------------|--------|------|
+| Apex Legends | Native | Source | https://store.steampowered.com/app/730 |
 | - | - | Unity | - |
 | - | - | Unreal | - |
-| Apex Legends | Native | Source | https://store.steampowered.com/app/730 |
 | - | - | Godot | - |
