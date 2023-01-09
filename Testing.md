@@ -13,6 +13,7 @@
 
 - [ ] Run each game listed in the [Suggested Games](#suggested-games) section.
     - [ ] Opens correctly to main menu
+    - [ ] Responds to input, plays audio, and displays graphical content
     - [ ] Uses the correct GPU
     - [ ] Settings (especially graphics) populate correctly and can be modified
     - [ ] Changes window mode (fullscreen, windowed)
@@ -23,6 +24,7 @@
 
 - [ ] Run each game listed in the [Additional Games](#additional-games) section.
     - [ ] Opens correctly to main menu
+    - [ ] Responds to input, plays audio, and displays graphical content
     - [ ] Uses the correct GPU
     - [ ] Settings (especially graphics) populate correctly and can be modified
     - [ ] Changes window mode (fullscreen, windowed)
