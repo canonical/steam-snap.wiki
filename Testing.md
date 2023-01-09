@@ -33,10 +33,10 @@ The following is a list of *free* games using various engines and varying Linux 
 
 | Game | Native/Proton | Engine | Link |
 |------|---------------|--------|------|
-| Floating Point | Native | Unity | https://store.steampowered.com/app/302380/Floating_Point/ |
-| Life is Strange - Episode 1 | Native | Unreal | https://store.steampowered.com/app/319630/Life_is_Strange__Episode_1/ |
-| Team Fortress 2 | Native | Source | https://store.steampowered.com/app/440/Team_Fortress_2/ |
-| Rocket Bots | Native | Godot | https://store.steampowered.com/app/1359160/Rocket_Bots/ |
+| Floating Point | Native | Unity | https://store.steampowered.com/app/302380 |
+| Life is Strange - Episode 1 | Native | Unreal | https://store.steampowered.com/app/319630 |
+| Team Fortress 2 | Native | Source | https://store.steampowered.com/app/440 |
+| Rocket Bots | Native | Godot | https://store.steampowered.com/app/1359160 |
 | - | Native | CRYENGINE | - |
 | - | Native | GameMaker | - |
 ||
@@ -45,7 +45,7 @@ The following is a list of *free* games using various engines and varying Linux 
 | - | Proton | Source | - |
 | - | Proton | Godot | - |
 | - | Proton | Lumberyard | - |
-| Warface | Proton | CRYENGINE | https://store.steampowered.com/app/291480/Warface/ |
+| Warface | Proton | CRYENGINE | https://store.steampowered.com/app/291480 |
 | - | Proton | GameMaker | - |
 
 ## Additional Games
@@ -56,5 +56,5 @@ The following is a list of *free* games using various engines and varying Linux 
 |------|---------------|--------|------|
 | - | - | Unity | - |
 | - | - | Unreal | - |
-| Apex Legends | Native | Source | https://store.steampowered.com/app/730/CounterStrike_Global_Offensive/ |
+| Apex Legends | Native | Source | https://store.steampowered.com/app/730 |
 | - | - | Godot | - |
