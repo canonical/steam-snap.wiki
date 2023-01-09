@@ -1,1 +1,60 @@
-Steam Snap Test Plan
+# Testing
+
+*The following steps assume you have successfully created a `steam_*.snap` with `snapcraft` and installed it with `snap install steam_*.snap --dangerous`.*
+
+*Repeat the below steps on every combination of GPUs possible on your system. On hybrid systems, try in hybrid mode (both cards on and available) and dedicated GPU modes (single card on and available). [See the Wiki](https://github.com/canonical/steam-snap/wiki/FAQ#how-do-i-use-my-dedicated-gpu) for tips on switching graphics cards.*
+
+## Required Steps
+
+- [ ] Run `snap run steam.test`. Ensure GLX and Vulkan both report "passed".
+- [ ] Run `snap run steam.report --no-submit`. Ensure that no error occurs and each field is populated with the correct data for your system.
+- [ ] Run `snap run steam`. Ensure Steam correctly starts, you can log in, and each tab (Store, Library, etc.) populates correctly with content.
+- [ ] Run a game. Ensure it opens and can be played.
+
+## Additional Suggested Steps
+
+- [ ] Run each game listed in the [Games](#Games) section.
+    - [ ] Opens correctly to main menu
+    - [ ] Uses the correct GPU
+    - [ ] Settings (especially graphics) populate correctly and can be modified
+    - [ ] Changes window mode (fullscreen, windowed)
+    - [ ] `Alt-Tab` works and doesn't crash the game
+    - [ ] Can be played properly
+
+## Additional Optional Steps
+
+# Games
+
+The following is a list of *free* games using various engines and varying Linux support.
+
+## Suggested Games
+
+*These games are generally small in scope and size.*
+
+| Game | Native/Proton | Engine | Link |
+|------|---------------|--------|------|
+| Floating Point | Native | Unity | https://store.steampowered.com/app/302380/Floating_Point/ |
+| Life is Strange - Episode 1 | Native | Unreal | https://store.steampowered.com/app/319630/Life_is_Strange__Episode_1/ |
+| Team Fortress 2 | Native | Source | https://store.steampowered.com/app/440/Team_Fortress_2/ |
+| Rocket Bots | Native | Godot | https://store.steampowered.com/app/1359160/Rocket_Bots/ |
+| - | Native | CRYENGINE | - |
+| - | Native | GameMaker | - |
+||
+| - | Proton | Unity | - |
+| - | Proton | Unreal | - |
+| - | Proton | Source | - |
+| - | Proton | Godot | - |
+| - | Proton | Lumberyard | - |
+| Warface | Proton | CRYENGINE | https://store.steampowered.com/app/291480/Warface/ |
+| - | Proton | GameMaker | - |
+
+## Additional Games
+
+*These games are generally large in scope and size.*
+
+| Game | Native/Proton | Engine | Link |
+|------|---------------|--------|------|
+| - | - | Unity | - |
+| - | - | Unreal | - |
+| Apex Legends | Native | Source | https://store.steampowered.com/app/730/CounterStrike_Global_Offensive/ |
+| - | - | Godot | - |
