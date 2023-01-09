@@ -11,7 +11,7 @@
 
 ## Additional Suggested Steps
 
-- [ ] Run each game listed in the [Games](#Games) section.
+- [ ] Run each game listed in the [Suggested Games](#suggested-games) section.
     - [ ] Opens correctly to main menu
     - [ ] Uses the correct GPU
     - [ ] Settings (especially graphics) populate correctly and can be modified
@@ -20,6 +20,14 @@
     - [ ] Can be played properly
 
 ## Additional Optional Steps
+
+- [ ] Run each game listed in the [Additional Games](#additional-games) section.
+    - [ ] Opens correctly to main menu
+    - [ ] Uses the correct GPU
+    - [ ] Settings (especially graphics) populate correctly and can be modified
+    - [ ] Changes window mode (fullscreen, windowed)
+    - [ ] `Alt-Tab` works and doesn't crash the game
+    - [ ] Can be played properly
 
 # Games
 
