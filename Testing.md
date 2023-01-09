@@ -2,7 +2,7 @@
 
 *Repeat the below steps on every combination of GPUs possible on your system. On hybrid systems, try in hybrid mode (both cards on and available) and dedicated GPU modes (single card on and available). [See the Wiki](https://github.com/canonical/steam-snap/wiki/FAQ#how-do-i-use-my-dedicated-gpu) for tips on switching graphics cards.*
 
-## Required Steps
+## Minimum Steps
 
 - [ ] Run `snap run steam.test`. Ensure GLX and Vulkan both report "passed".
 - [ ] Run `snap run steam.report --no-submit`. Ensure that no error occurs and each field is populated with the correct data for your system.
@@ -11,7 +11,7 @@
 
 ## Additional Suggested Steps
 
-- [ ] Run each game listed in the [Suggested Games](#suggested-games) section.
+- [ ] Run each game listed in the [Suggested Games](#suggested-games) section. At a minimum, choose 1 Native game and 1 Proton game.
     - [ ] Opens correctly to main menu
     - [ ] Responds to input, plays audio, and displays graphical content
     - [ ] Uses the correct GPU
@@ -19,6 +19,7 @@
     - [ ] Changes window mode (fullscreen, windowed)
     - [ ] `Alt-Tab` works and doesn't crash the game
     - [ ] Can be played properly
+- [ ] Install a game. Ensure the installer UI is correct, the game is installed in the right place, and it can be played.
 
 ## Additional Optional Steps
 
@@ -30,10 +31,13 @@
     - [ ] Changes window mode (fullscreen, windowed)
     - [ ] `Alt-Tab` works and doesn't crash the game
     - [ ] Can be played properly
+- [ ] Go to `Steam > Settings > Downloads > Steam Library Folders`. Ensure you can add additional locations on the same disk, and locations on external disks. Also ensure you can install a game in each location.
 
 # Games
 
 The following is a list of *free* games using various engines and varying Linux support.
+
+*If you cannot run every game in a list, prioritize games in top-down order and ensure you use both a Proton and a Native game.*
 
 ## Suggested Games
 
