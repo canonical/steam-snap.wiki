@@ -32,7 +32,9 @@
     - [ ] `Alt-Tab` works and doesn't crash the game
     - [ ] Can be played properly
 - [ ] Go to `Steam > Settings > Downloads > Steam Library Folders`. Ensure you can add additional locations on the same disk, and locations on external disks. Also ensure you can install a game in each location.
+- [ ] Go to `Steam > Settings > Steam Play` and ensure you can toggle Steam Play and alter Proton versions.
 - [ ] Switch to non-English keyboard (ex. Russian). Ensure you can type non-English characters into the Steam client.
+- [ ] [Ensure you can add a custom Proton version and use it.](https://github.com/canonical/steam-snap/wiki/FAQ#how-do-i-use-a-custom-proton-version)
 
 # Games
 
