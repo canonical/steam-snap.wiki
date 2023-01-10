@@ -61,8 +61,7 @@ The following is a list of *free* games using various engines and varying Linux 
 | - | Proton | Source | - |
 | - | Proton | Godot | - |
 | - | Proton | Lumberyard | - |
-| Warface | Proton | CRYENGINE | https://store.steampowered.com/app/291480 |
-| - | Proton | GameMaker | - |
+| Gauntlet | Proton | Bitsquid | https://store.steampowered.com/app/258970/Gauntlet_Slayer_Edition/
 
 ## Additional Games
 
