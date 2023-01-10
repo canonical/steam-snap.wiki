@@ -53,15 +53,12 @@ The following is a list of *free* games using various engines and varying Linux 
 | Floating Point | Native | Unity | https://store.steampowered.com/app/302380 |
 | Life is Strange - Episode 1 | Native | Unreal | https://store.steampowered.com/app/319630 |
 | Rocket Bots | Native | Godot | https://store.steampowered.com/app/1359160 |
-| - | Native | CRYENGINE | - |
-| - | Native | GameMaker | - |
 ||
-| - | Proton | Unity | - |
+| Unturned | Proton | Unity | https://store.steampowered.com/app/304930 |
 | - | Proton | Unreal | - |
 | - | Proton | Source | - |
-| - | Proton | Godot | - |
-| - | Proton | Lumberyard | - |
-| Gauntlet | Proton | Bitsquid | https://store.steampowered.com/app/258970/Gauntlet_Slayer_Edition/
+| Brawlhalla | Proton | Custom | - | https://store.steampowered.com/app/291550 |
+| Goose Goose Duck | Proton | ? | https://store.steampowered.com/app/1568590 |
 
 ## Additional Games
 
