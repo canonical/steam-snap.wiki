@@ -2,13 +2,7 @@ Welcome to the steam-snap wiki!
 
 # Install
 
-First, make sure snapd is on the beta channel with
-
-```shell
-snap refresh snapd --beta
-```
-
-Then, install Steam via a terminal with
+Install Steam via a terminal with
 
 ```shell
 snap install steam --beta
