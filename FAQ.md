@@ -78,7 +78,7 @@ means I have an integrated Intel graphics card (UHD Graphics 630) that is includ
 
 # How do I use a different mesa/graphics version?
 
-As of the `gaming-graphics` branch (currently not publically available), the Steam Snap relies on the gaming-graphics-core22 snap for graphics packages (see `snap connections steam`). You may switch gaming-graphics-core22 to a different channel to use different versions of mesa and other graphics libraries.
+If you're using the `edge` channel of Steam, the Snap relies on the gaming-graphics-core22 Snap for graphics packages (see `snap connections steam`). You may switch gaming-graphics-core22 to a different channel to use different versions of mesa and other graphics libraries.
 
 Currently, the channels are `oibaf-latest` (bleeding edge), `kisak-fresh` (new, but stable), and `kisak-turtle` (most stable). Switch between them with the following:
 
