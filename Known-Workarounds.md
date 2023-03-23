@@ -1,6 +1,6 @@
 *Known workarounds for various games that may have trouble running in a snap environment*
 
-# Factorio
+# Factorio <sup>[1](https://github.com/canonical/steam-snap/discussions/91#discussioncomment-5398406)</sup>
 
 Factorio will try to write to your home directory to save game data, but this isn't allowed for Snaps. Follow these steps to fix this:
 
@@ -17,5 +17,3 @@ This will cause Factorio to use the config file at `~/snap/steam/common/.steam/s
     read-data=__PATH__executable__/../../data
     write-data=__PATH__executable__/../../writedata
     ```
-
-[Source](https://github.com/canonical/steam-snap/discussions/91#discussioncomment-5398406)
