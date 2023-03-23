@@ -10,10 +10,13 @@ Factorio will try to write to your home directory to save game data, but this is
 
 This will cause Factorio to use the config file at `~/snap/steam/common/.steam/steam/steamapps/common/Factorio/config/config.ini`, so, let's create the `config.ini` file:
 
-1. Create the file `~/snap/steam/common/.steam/steam/steamapps/common/Factorio/config/config.ini` and open it up
-2. Add this content:
+1. Ensure the `config` directory exists, e.g. `mkdir -p ~/snap/steam/common/.steam/steam/steamapps/common/Factorio/config`
+2. Create the file `~/snap/steam/common/.steam/steam/steamapps/common/Factorio/config/config.ini` and open it up
+3. Add this content verbatim:
     ```
     [path]
     read-data=__PATH__executable__/../../data
     write-data=__PATH__executable__/../../writedata
     ```
+
+You should be able to start Factorio now! *If Factorio asks to reset the config file, select "yes" (it will keep the custom paths we put in).*
