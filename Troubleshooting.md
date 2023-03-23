@@ -1,6 +1,6 @@
 # Troubleshooting Specific Games
 
-Check [ProtonDB][3] to see if your game *should* work based on other's input. Other information and tips are also sometimes posted by other users.
+You may check the [reports][reports] discussions for troubleshooting tips with a specific game, and expected results. Also check [ProtonDB][3] to see if your game *should* work based on other's input. If our [reports][reports] don't contain the game you're experiencing issues with, feel free to add it with the [steam.report tool][steamreport]. Some games may also be listed on the [Known Workarounds page][workarounds].
 
 You can also check the [PC Gaming Wiki][10] for information on game compatibility, local and cloud game files, and system support.
 
@@ -140,3 +140,6 @@ Run `snap refresh steam --amend` to switch to a verified branch.
 [9]: https://github.com/canonical/steam-snap/pull/34
 [10]: https://www.pcgamingwiki.com/wiki
 [issues]: https://github.com/canonical/steam-snap/issues
+[reports]: https://github.com/canonical/steam-snap/discussions/categories/game-reports
+[steamreport]: https://github.com/canonical/steam-snap/wiki/Troubleshooting#submitting-a-steam-report
+[workarounds]: https://github.com/canonical/steam-snap/wiki/Known-Workarounds
