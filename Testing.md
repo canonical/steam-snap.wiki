@@ -39,9 +39,9 @@
 - [ ] Switch to non-English keyboard (ex. Russian). Ensure you can type non-English characters into the Steam client.
 - [ ] [Ensure you can add a custom Proton version and use it.](https://github.com/canonical/steam-snap/wiki/FAQ#how-do-i-use-a-custom-proton-version)
 - [ ] Test MangoHUD
-    - [ ] In the Snap shell, make sure MangoHUD works with `mangohud glxgears`
-    - [ ] For *native* games, ensure adding `mangohud %command%` as launch options works and displays MangoHUD
-    - [ ] For *Proton* games, it is not expected to work, see [here](https://github.com/flightlessmango/MangoHud/issues/369)
+    - [ ] In the Snap shell, make sure MangoHUD works with `mangohud glxgears`.
+    - [ ] For *native* games, ensure adding `mangohud %command%` as launch options works and displays MangoHUD.
+    - [ ] For *Proton* games, MangoHUD is not expected to work, see [here](https://github.com/flightlessmango/MangoHud/issues/369). The game should run, however.
 
 # Games
 
