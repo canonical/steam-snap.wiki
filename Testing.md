@@ -7,7 +7,7 @@
 - [ ] Run `snap run steam.test`. Ensure GLX and Vulkan both report "passed".
 - [ ] Run `snap run steam.report --no-submit`. Ensure that no error occurs and each field is populated with the correct data for your system.
 - [ ] Run `snap run steam`. Ensure Steam correctly starts, you can log in, and each tab (Store, Library, etc.) populates correctly with content.
-- [ ] Run a game. Ensure it opens and can be played.
+- [ ] Run some games. Ensure they open and can be played.
 
 ## Additional Suggested Steps
 
@@ -38,6 +38,10 @@
 - [ ] Go to Big Picture Mode. Ensure all text is properly displayed and you can navigate the UI.
 - [ ] Switch to non-English keyboard (ex. Russian). Ensure you can type non-English characters into the Steam client.
 - [ ] [Ensure you can add a custom Proton version and use it.](https://github.com/canonical/steam-snap/wiki/FAQ#how-do-i-use-a-custom-proton-version)
+- [ ] Test MangoHUD
+    - [ ] In the Snap shell, make sure MangoHUD works with `mangohud glxgears`
+    - [ ] For *native* games, ensure adding `mangohud %command%` as launch options works and displays MangoHUD
+    - [ ] For *Proton* games, it is not expected to work, see [here](https://github.com/flightlessmango/MangoHud/issues/369)
 
 # Games
 
