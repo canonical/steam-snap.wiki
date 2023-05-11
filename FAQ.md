@@ -76,6 +76,10 @@ For example,
 ```
 means I have an integrated Intel graphics card (UHD Graphics 630) that is included with my CPU, as well as a discrete/dedicated NVIDIA graphics card (GTX 1650).
 
+# How do I use controllers?
+
+
+
 # How do I use a different mesa/graphics version?
 
 If you're using the `edge` channel of Steam, the Snap relies on the gaming-graphics-core22 Snap for graphics packages (see `snap connections steam`). You may switch gaming-graphics-core22 to a different channel to use different versions of mesa and other graphics libraries.
