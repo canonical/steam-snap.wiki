@@ -78,9 +78,12 @@ means I have an integrated Intel graphics card (UHD Graphics 630) that is includ
 
 # How do I use controllers?
 
-You need the `joystick` plug to be connected. Run `snap connect steam:joystick`.
+In Steam, enter Big Picture Mode (next to the close and minimize buttons on the top right of the client), then go to `Settings > Controllers`. You should be able to enable configurations for your controller type and see your controller appear in the list. If not, make sure the following plugs are connected (these will likely already be connected automatically):
+- `joystick`: `snap connect steam:joystick`
+- `hardware-observe`: `snap connect steam:hardware-observe`
+- `uinput`: `snap connect steam:uinput`
 
-You may also need `hardware-observe` and/or `uninput`: `snap connect steam:hardware-observe`, `snap connect steam:uinput`.
+<img src="https://github.com/canonical/steam-snap/assets/101582426/efc50cd6-305a-4dee-9ca3-317a0e747b1b" width="50%" />
 
 # How do I use a different mesa/graphics version?
 
