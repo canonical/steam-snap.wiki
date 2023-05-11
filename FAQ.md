@@ -80,6 +80,8 @@ means I have an integrated Intel graphics card (UHD Graphics 630) that is includ
 
 You need the `joystick` plug to be connected. Run `snap connect steam:joystick`.
 
+You may also need `hardware-observe` and/or `uninput`: `snap connect steam:hardware-observe`, `snap connect steam:uinput`.
+
 # How do I use a different mesa/graphics version?
 
 If you're using the `edge` channel of Steam, the Snap relies on the gaming-graphics-core22 Snap for graphics packages (see `snap connections steam`). You may switch gaming-graphics-core22 to a different channel to use different versions of mesa and other graphics libraries.
