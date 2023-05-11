@@ -78,7 +78,7 @@ means I have an integrated Intel graphics card (UHD Graphics 630) that is includ
 
 # How do I use controllers?
 
-
+You need the `joystick` plug to be connected. Run `snap connect steam:joystick`.
 
 # How do I use a different mesa/graphics version?
 
