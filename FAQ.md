@@ -78,7 +78,7 @@ means I have an integrated Intel graphics card (UHD Graphics 630) that is includ
 
 # How do I use controllers?
 
-In Steam, enter Big Picture Mode (next to the close and minimize buttons on the top right of the client), then go to `Settings > Controllers`. You should be able to enable configurations for your controller type and see your controller appear in the list. If not, make sure the following plugs are connected (these will likely already be connected automatically):
+In Steam, enter Big Picture Mode (next to the close and minimize buttons on the top right of the client), then go to `Settings > Controller`. You should be able to enable configurations for your controller type and see your controller appear in the list. If not, make sure the following plugs are connected (these will likely already be connected automatically):
 - `joystick`: `snap connect steam:joystick`
 - `hardware-observe`: `snap connect steam:hardware-observe`
 - `uinput`: `snap connect steam:uinput`
