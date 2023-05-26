@@ -40,6 +40,8 @@ Additionally, disabling Steam Play entirely will then only then allow you to ins
 
 ## How do I use a custom Proton version?
 
+[*Proton GE instructions for reference.*](https://github.com/GloriousEggroll/proton-ge-custom#snap)
+
 1. Run Steam at least once
 2. Create the `compatibilitytools.d` directory
 ```shell
