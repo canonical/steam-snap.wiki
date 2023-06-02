@@ -114,7 +114,7 @@ You may add configuration options to your launch options by specifying the `MANG
 ### Configuration Files
 
 1. Run `snap run --shell steam`
-2. Make the MangoHUD config directory: `mkdir -p ~/.config/MangoHud
+2. Make the MangoHUD config directory: `mkdir -p ~/.config/MangoHud`
 3. Copy the default config file: `cp $SNAP/usr/share/doc/mangohud/MangoHud.conf.example ~/.config/MangoHud/MangoHud.conf`
 4. Edit `~/.config/MangoHud/MangoHud.conf` to your liking
 5. Run MangoHUD like usual
