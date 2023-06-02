@@ -97,6 +97,28 @@ Currently, the channels are `oibaf-latest` (bleeding edge), `kisak-fresh` (new, 
 snap refresh gaming-graphics-core22 --channel <channel>
 ```
 
+# How do I use MangoHUD?
+
+*Currently, only available in the `edge` branch.*
+
+## [Using MangoHUD](https://github.com/flightlessmango/MangoHud#normal-usage)
+
+Add `mangohud %command%` to your game launch options.
+
+## [Configuring MangoHUD](https://github.com/flightlessmango/MangoHud#hud-configuration)
+
+### Environment Variables
+
+You may add configuration options to your launch options by specifying the `MANGOHUD_CONFIG` environment variable in your launch options. For example, `MANGOHUD_CONFIG=time mangohud %command%`.
+
+### Configuration Files
+
+1. Run `snap run --shell steam`
+2. Make the MangoHUD config directory: `mkdir -p ~/.config/MangoHud
+3. Copy the default config file: `cp $SNAP/usr/share/doc/mangohud/MangoHud.conf.example ~/.config/MangoHud/MangoHud.conf`
+4. Edit `~/.config/MangoHud/MangoHud.conf` to your liking
+5. Run MangoHUD like usual
+
 # How do I update Steam/snapd?
 
 Steam will update itself like it normally does. If the Steam *Snap* is updated, the Snap will be updated automatically. However, you can force an update immediately by running `snap refresh steam`.
