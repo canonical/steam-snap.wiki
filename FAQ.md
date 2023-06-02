@@ -101,6 +101,8 @@ snap refresh gaming-graphics-core22 --channel <channel>
 
 *Currently, only available in the `edge` branch.*
 
+*MangoHUD support is still spotty, works best with **native** **OpenGL** games*
+
 ## [Using MangoHUD](https://github.com/flightlessmango/MangoHud#normal-usage)
 
 Add `mangohud %command%` to your game launch options.
