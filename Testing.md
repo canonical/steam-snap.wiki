@@ -1,3 +1,5 @@
+*Generally for internal use.*
+
 *The following steps assume you have successfully created a `steam_*.snap` with `snapcraft` and installed it with `snap install steam_*.snap --dangerous`. This also assumes you have Steam Play (Proton) enabled for any game.*
 
 *Repeat the below steps on every combination of GPUs possible on your system. On hybrid systems, try in hybrid mode (both cards on and available) and dedicated GPU modes (single card on and available). [See the Wiki](https://github.com/canonical/steam-snap/wiki/FAQ#how-do-i-use-my-dedicated-gpu) for tips on switching graphics cards.*
