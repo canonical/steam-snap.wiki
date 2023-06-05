@@ -25,3 +25,4 @@ snap connect steam:audo-record
 - [Snap Store Page](https://snapcraft.io/steam)
 - [Source](https://github.com/canonical/steam-snap)
 - [Steam](https://store.steampowered.com/about/)
+- [ProtonDB](https://www.protondb.com/)
