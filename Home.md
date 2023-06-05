@@ -5,7 +5,7 @@ Welcome to the steam-snap wiki!
 Install Steam via a terminal with
 
 ```shell
-snap install steam --stable
+snap install steam
 ```
 
 or, via your [Desktop Store](https://snapcraft.io/steam).
