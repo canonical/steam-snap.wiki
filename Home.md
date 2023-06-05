@@ -1,14 +1,14 @@
 Welcome to the steam-snap wiki!
 
-# Install
+# [Install](https://snapcraft.io/steam)
 
 Install Steam via a terminal with
 
 ```shell
-snap install steam --beta
+snap install steam --stable
 ```
 
-or via the desktop app store.
+or, via your [Desktop Store](https://snapcraft.io/steam).
 
 # Useful Links
 
