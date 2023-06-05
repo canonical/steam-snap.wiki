@@ -15,8 +15,3 @@ or, via your [Desktop Store](https://snapcraft.io/steam).
 - [Snap Store Page](https://snapcraft.io/steam)
 - [Source](https://github.com/canonical/steam-snap)
 - [Steam](https://store.steampowered.com/about/)
-
-# Pages
-
-- [FAQ](FAQ)
-- [Troubleshooting](Troubleshooting)
