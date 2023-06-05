@@ -78,3 +78,17 @@ The following is a list of *free* games using various engines and varying Linux 
 | - | - | Unity | - |
 | - | - | Unreal | - |
 | - | - | Godot | - |
+
+# Collections
+
+Steam game collections can be a useful feature for keeping track of well-tested games. Follow these steps to create a *Dynamic Collection* that automatically populates with games based on Steam Deck status:
+
+1. Go to Steam's Library tab
+2. Click the four boxes to the right of Home 
+> <img src=https://github.com/canonical/steam-snap/assets/101582426/7cb0bafa-7749-44c8-99d9-8fa0221bbe0e width="25%">
+3. Click the empty box labeled "Create a new Collection"
+4. Give it a name, e.g. "Verified and Playable on Deck"
+5. Select *Create Dynamic Collection*
+6. Under Hardware Support, click the *Steam Deck* dropdown and select a verified status for the collection
+> <img src="https://github.com/canonical/steam-snap/assets/101582426/7e32ce80-b225-4ebc-bb31-46e6048da901" width="25%">
+7. Scroll down and you should see all the games in your library that meet the criteria you selected
