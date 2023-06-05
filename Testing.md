@@ -92,3 +92,5 @@ Steam game collections can be a useful feature for keeping track of well-tested 
 6. Under Hardware Support, click the *Steam Deck* dropdown and select a verified status for the collection
 > <img src="https://github.com/canonical/steam-snap/assets/101582426/7e32ce80-b225-4ebc-bb31-46e6048da901" width="50%">
 7. Scroll down and you should see all the games in your library that meet the criteria you selected
+
+Repeat steps 1 and 2 to see past collections you've made or to create new collections.
