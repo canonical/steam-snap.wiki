@@ -12,6 +12,8 @@ If you can't run a game installed in another storage device, try installing the 
 
 If you can't run a game with your dedicated GPU and have an integrated GPU, try using your integrated GPU.
 
+Connect `hardware-observe` and `system-observe`: `snap connect steam:hardware-observe`, `snap connect steam:system-observe`.
+
 # Switch/Update Branch
 
 ## Beta (recommended)
