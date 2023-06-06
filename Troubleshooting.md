@@ -16,19 +16,13 @@ Connect `hardware-observe` and `system-observe`: `snap connect steam:hardware-ob
 
 # Switch/Update Branch
 
-## Beta (recommended)
-
 ```shell
-snap refresh steam --beta
+snap refresh steam --<branch>
 ```
 
-## Edge (bleeding edge)
+Available branches: `stable`, `candidate`, `beta`, `edge`
 
-```shell
-snap refresh steam --edge
-```
-
-This branch is synced with the `main` branch of this repository at a regular interval.
+See more info with `snap info steam`.
 
 ## Check Version/Branch
 
