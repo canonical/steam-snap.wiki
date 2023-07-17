@@ -1,5 +1,7 @@
 Welcome to the steam-snap wiki!
 
+<sub>This Snap is *not* associated with Valve. For information regarding the official (deb) version of Steam, see Valve's repository here: https://github.com/ValveSoftware/steam-for-linux.</sub>
+
 # [Install](https://snapcraft.io/steam)
 
 Install Steam via a terminal with
