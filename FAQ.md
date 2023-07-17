@@ -89,7 +89,7 @@ In Steam, enter Big Picture Mode (next to the close and minimize buttons on the 
 
 # How do I use a different mesa/graphics version?
 
-If you're using the `edge` channel of Steam, the Snap relies on the gaming-graphics-core22 Snap for graphics packages (see `snap connections steam`). You may switch gaming-graphics-core22 to a different channel to use different versions of mesa and other graphics libraries.
+If you're using the `edge` channel of Steam, the Snap relies on the [gaming-graphics-core22 Snap][gaminggraphics] for graphics packages (see `snap connections steam`). You may switch [gaming-graphics-core22][gaminggraphics] to a different channel to use different versions of mesa and other graphics libraries.
 
 Currently, the channels are `oibaf-latest` (bleeding edge), `kisak-fresh` (new, but stable), and `kisak-turtle` (most stable). Switch between them with the following:
 
@@ -153,3 +153,4 @@ Your *revision* is the number at the end by `installed:` in parenthesis.
 [9]: https://github.com/canonical/steam-snap/pull/34
 [10]: https://github.com/ValveSoftware/Proton
 [11]: https://www.winehq.org/
+[gaminggraphics]: https://github.com/canonical/gaming-graphics/
