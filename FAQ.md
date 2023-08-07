@@ -55,6 +55,17 @@ mkdir -p ~/snap/steam/common/.steam/root/compatibilitytools.d
 
 ## NVIDIA
 
+### 32-bit Driver
+
+**It is recommended to install the 32-bit NVIDIA drivers alongside your usual 64-bit NVIDIA drivers for the best experience.**
+
+To install on Ubuntu, run:
+```shell
+sudo dpkg --add-architecture i386
+sudo apt update
+sudo apt install libnvidia-gl-<YOUR_DRIVER_VERSION>:i386
+```
+
 ### Enabling a graphics card
 
 Switch between graphics modes with `sudo prime-select <mode>` and reboot. For games to use your graphics card, `prime-select` should be set to `nvidia` or `on-demand`. Show your current graphics mode with `sudo prime-select query`. *Note: exclusively using a discrete graphics card (`nvidia` option) will use more power than normal.*
