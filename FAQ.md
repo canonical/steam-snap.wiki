@@ -66,6 +66,8 @@ sudo apt update
 sudo apt install libnvidia-gl-<YOUR_DRIVER_VERSION>:i386
 ```
 
+*Replace `<YOUR_DRIVER_VERSION>` with your NVIDIA driver version. This can be found in `nvidia-smi` or something like `glxinfo -B`.*
+
 ### Enabling a graphics card
 
 Switch between graphics modes with `sudo prime-select <mode>` and reboot. For games to use your graphics card, `prime-select` should be set to `nvidia` or `on-demand`. Show your current graphics mode with `sudo prime-select query`. *Note: exclusively using a discrete graphics card (`nvidia` option) will use more power than normal.*
