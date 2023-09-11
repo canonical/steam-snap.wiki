@@ -22,6 +22,22 @@ snap connect steam:hardware-observe
 snap connect steam:audo-record
 ```
 
+# Uninstall
+
+You should consider disabling snapshotting when uninstalling Steam, as snapshots can be incredibly large and take a long time to create since they will contain your Steam library.
+
+To uninstall, run either
+```bash
+# Completely removes Steam and its data, without creating a snapshot
+snap remove --purge steam
+```
+or
+```bash
+# Disables snapshots for ALL snaps on your system, and then removes Steam (you can set this back to yes after)
+snap set system snapshots.automatic.retention=no
+snap remove steam
+```
+
 # Useful Links
 
 - [Snap Store Page](https://snapcraft.io/steam)
