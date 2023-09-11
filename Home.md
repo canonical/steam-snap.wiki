@@ -33,7 +33,7 @@ snap remove --purge steam
 ```
 or
 ```bash
-# Disables snapshots for ALL snaps on your system, and then removes Steam (you can set this back to yes after)
+# Disables snapshots for ALL snaps on your system, and then removes Steam (you can set this back to 744h after)
 snap set system snapshots.automatic.retention=no
 snap remove steam
 ```
