@@ -84,24 +84,23 @@ The [Arch wiki][8] also has some information regarding Steam and HiDPI issues.
 
 # Submitting a Steam Report
 
-Individual games and setups will often face unique issues, which is why it may be useful to report games/your setup to us for review. As of Snap revision 66 (currently in edge), a script is included to automatically collect some system data and open a new discussion post for reporting. To use it, follow the steps below:
+Individual games and setups will often face unique issues, which is why it may be useful to report games/your setup to us for review. As of Snap revision 66, a script is included to automatically collect some system data and open a new discussion post for reporting.
 
-1. Open a terminal window
-2. Make sure `system-observe` and `hardware-observe` are connected. **You only need to do this once**. Run both of the following:
-```shell
-snap connect steam:system-observe
-snap connect steam:hardware-observe
-```
-3. Run the steamreport tool
-```shell
-snap run steam.report
-```
-  - Run `snap run steam.report <game-name>` to use the game's name as the report subject
-  - Run `snap run steam.report --no-submit` to just display the information gathered
-  - *You may alternatively run `steamreport` from inside the Snap's shell environment.*
-4. A browser window should open to a new post on the [Game Reports discussion category](https://github.com/canonical/steam-snap/discussions/categories/game-reports). If you have any additional logs, paste them at the end of the post; any additional details you can provide can be helpful. If a post for your game already exists, consider adding your information as a comment on the existing post instead of creating a new one. Feel free to add workarounds and your individual investigations to these threads as well.
+As of revision 165 (currently stable), this script has be upgraded to use a GTK-based dialog. To use it, follow the steps below:
 
-*NOTE: This is NOT a replacement for [issues][issues]. Instead, discussion posts are a way to communicate a game's functionality with your setup and troubleshoot with other users. If the game, your setup, or other users' setups expose a new problem, an issue will be opened. This is to reduce issue clutter, and discuss workarounds to specific games.*
+1. Ensure `system-observe` and `hardware-observe` are connected with `snap connect steam:system-observe` and `snap connect steam:hardware-observe` respectfully 
+2. Right click Steam and select "Report", or run `snap run steam.report` from a terminal window
+    - If the necessary connections aren't connected, you'll see a prompt to do so
+    - *The report window may take a few seconds to gather information*
+3. Copy the resulting report, or use the buttons to open a new issue or discussion with your report information auto-filled
+
+Example report dialog:
+
+<img src="https://github.com/canonical/steam-snap/assets/101582426/3ce372bd-f410-4969-b345-a694faf77f85" width="50%" />
+
+The CLI version of the report tool can still be used, simply run `snap run steam.report --cli`.
+
+*NOTE: Game report discussions are NOT a replacement for [issues][issues]. Instead, discussion posts are a way to communicate a game's functionality with your setup and troubleshoot with other users. If the game, your setup, or other users' setups expose a new problem, an issue should be opened. This is to reduce issue clutter, and discuss workarounds to specific games.*
 
 # Opening Issues
 
