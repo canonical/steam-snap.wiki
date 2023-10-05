@@ -20,3 +20,5 @@ This will cause Factorio to use the config file at `~/snap/steam/common/.steam/s
     ```
 
 You should be able to start Factorio now! *If Factorio asks to reset the config file, select "yes" (it will keep the custom paths we put in).*
+
+*Note: you may lose out on Steam's cloud sync functionality by changing the save directories like this. To work around that, you can pretty easily just copy the files in `~/snap/steam/common/.local/share/Steam/steamapps/common/Factorio/writedata` to any other computer.*
