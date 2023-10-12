@@ -19,7 +19,7 @@ Most Snap connections you need will be automatically connected for you. However,
 snap connect steam:system-observe
 snap connect steam:hardware-observe
 # For audio recording features:
-snap connect steam:audo-record
+snap connect steam:audio-record
 ```
 
 # Uninstall
