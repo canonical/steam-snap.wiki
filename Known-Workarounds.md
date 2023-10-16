@@ -2,6 +2,8 @@
 
 # [Deus Ex: Revision](https://store.steampowered.com/app/397550/Deus_Ex_Revision/)
 
+*Source: https://github.com/canonical/steam-snap/issues/78#issuecomment-1334686442*
+
 This "game" is actually a mod over [Deus Ex](https://store.steampowered.com/app/6910/Deus_Ex_Game_of_the_Year_Edition/), you **must** have the base [Deus Ex GOTY](https://store.steampowered.com/app/6910/Deus_Ex_Game_of_the_Year_Edition/) game installed *as well as* Deus Ex: Revision for it to work.
 
 # Factorio
