@@ -74,6 +74,12 @@ Then, run `cd $SNAP` as most directories you want will be here. Other useful dir
 
 You can modify the launch options for a specific game by right-clicking the game in your library > Properties > Launch Options. Any options should end with `%command%`.
 
+# Steam Run Options
+
+Steam UI frozen or not responding? Try running Steam with `snap run steam -vgui` to use the old Steam UI, or try `snap run steam --reset`.
+
+Further reading: https://github.com/canonical/steam-snap/issues/266#issuecomment-1605657472, https://github.com/ValveSoftware/steam-for-linux/issues/9649, https://github.com/ValveSoftware/steam-for-linux/issues/9692
+
 # HiDPI
 
 Enable HiDPI support in the client by going to `Steam > Settings > Interface` and check *Enlarge text and icons based on monitor size*. Then, restart Steam for the changes to take effect.
