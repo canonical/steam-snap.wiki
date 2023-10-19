@@ -98,6 +98,8 @@ In Steam, enter Big Picture Mode (next to the close and minimize buttons on the 
 - `hardware-observe`: `snap connect steam:hardware-observe`
 - `uinput`: `snap connect steam:uinput`
 
+You may also (but usually shouldn't) need to install the `steam-devices` deb package on your host system, e.g. `sudo apt install --no-install-recommends steam-devices`.
+
 <img src="https://github.com/canonical/steam-snap/assets/101582426/efc50cd6-305a-4dee-9ca3-317a0e747b1b" width="50%" />
 
 # How do I use a different mesa/graphics version?
