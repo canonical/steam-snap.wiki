@@ -12,7 +12,7 @@ snap install steam
 
 or, via your [Desktop Store](https://snapcraft.io/steam).
 
-Most Snap connections you need will be automatically connected for you. However, it is recommended (but not required) to connect `system-observe` and `hardware-observe` for better compatibility, and `audo-record` if you use any of Steam's voice chat or recording features. Run `snap connections steam` for more connection info.
+Most Snap connections you need will be automatically connected for you. However, it is recommended (but not required) to connect `system-observe` and `hardware-observe` for better compatibility, and `audio-record` if you use any of Steam's voice chat or recording features. Run `snap connections steam` for more connection info.
 
 ```bash
 # For Steam compatibility:
