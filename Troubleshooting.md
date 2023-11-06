@@ -62,7 +62,7 @@ Alternatively, just copy/paste the logs from running Steam in the terminal start
 sudo dmesg
 ```
 
-Particularly, lines with `apparmor="DENIED"` are most useful.
+Particularly, lines with `apparmor="DENIED"` **and** `"snap.steam.steam"` are most useful.
 
 # Enter Snap Shell
 
