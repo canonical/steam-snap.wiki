@@ -54,6 +54,8 @@ This will create a text file containing the game's output in `/home/$USER/snap/s
 
 [*Credit to thatLeaflet.*](https://github.com/canonical/steam-snap/issues/49#issuecomment-1294286910)
 
+Alternatively, just copy/paste the logs from running Steam in the terminal starting from pressing the "Play" button in Steam.
+
 ## Kernel Logs
 
 ```shell
