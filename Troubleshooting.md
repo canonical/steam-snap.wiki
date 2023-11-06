@@ -1,10 +1,6 @@
-# Troubleshooting Specific Games
+# Generic Workarounds
 
-You may check the [reports][reports] discussions for troubleshooting tips with a specific game, and expected results. Also check [ProtonDB][3] to see if your game *should* work based on other's input. If our [reports][reports] don't contain the game you're experiencing issues with, feel free to add it with the [steam.report tool][steamreport]. Some games may also be listed on the [Known Workarounds page][workarounds].
-
-You can also check the [PC Gaming Wiki][10] for information on game compatibility, local and cloud game files, and system support.
-
-**Temporary Generic Workarounds (not solutions)**:
+*Give these a try before opening an issue.*
 
 - If you can't run a Native game, try forcing Proton Experimental.
 - If you can't run a game installed in another storage device, try installing the game on the default storage device instead.
@@ -13,6 +9,12 @@ You can also check the [PC Gaming Wiki][10] for information on game compatibilit
 - Restart your computer (*especially after updating packages or snaps relating to Steam or drivers*)
 
 *You can still open an issue if one of these workarounds fixes a problem, but please include what you've tried in your issue.*
+
+# Troubleshooting Specific Games
+
+You may check the [reports][reports] discussions for troubleshooting tips with a specific game, and expected results. Also check [ProtonDB][3] to see if your game *should* work based on other's input. If our [reports][reports] don't contain the game you're experiencing issues with, feel free to add it with the [steam.report tool][steamreport]. Some games may also be listed on the [Known Workarounds page][workarounds].
+
+You can also check the [PC Gaming Wiki][10] for information on game compatibility, local and cloud game files, and system support.
 
 # Switch/Update Branch
 
