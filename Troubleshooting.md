@@ -6,13 +6,13 @@ You can also check the [PC Gaming Wiki][10] for information on game compatibilit
 
 **Temporary Generic Workarounds (not solutions)**:
 
-If you can't run a Native game, try forcing Proton Experimental.
+- If you can't run a Native game, try forcing Proton Experimental.
+- If you can't run a game installed in another storage device, try installing the game on the default storage device instead.
+- If you can't run a game with your dedicated GPU and have an integrated GPU, try using your integrated GPU.
+- Connect `hardware-observe` and `system-observe`: `snap connect steam:hardware-observe`, `snap connect steam:system-observe`.
+- Restart your computer (*especially after updating packages or snaps relating to Steam or drivers*)
 
-If you can't run a game installed in another storage device, try installing the game on the default storage device instead.
-
-If you can't run a game with your dedicated GPU and have an integrated GPU, try using your integrated GPU.
-
-Connect `hardware-observe` and `system-observe`: `snap connect steam:hardware-observe`, `snap connect steam:system-observe`.
+*You can still open an issue if one of these workarounds fixes a problem, but please include what you've tried in your issue.*
 
 # Switch/Update Branch
 
