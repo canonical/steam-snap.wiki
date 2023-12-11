@@ -84,6 +84,10 @@ Steam UI frozen or not responding? Try running Steam with `snap run steam -vgui`
 
 Further reading: https://github.com/canonical/steam-snap/issues/266#issuecomment-1605657472, https://github.com/ValveSoftware/steam-for-linux/issues/9649, https://github.com/ValveSoftware/steam-for-linux/issues/9692
 
+# Using a dedicated GPU
+
+See the [GPU section of the FAQ](https://github.com/canonical/steam-snap/wiki/FAQ#how-do-i-use-my-dedicated-gpu).
+
 # HiDPI
 
 Enable HiDPI support in the client by going to `Steam > Settings > Interface` and check *Enlarge text and icons based on monitor size*. Then, restart Steam for the changes to take effect.
