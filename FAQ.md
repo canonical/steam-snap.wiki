@@ -76,6 +76,14 @@ Switch between graphics modes with `sudo prime-select <mode>` and reboot. For ga
 
 To view programs using your GPU as well as power usage and other information, run `nvidia-smi`. If a game is correctly using your GPU, a listing should appear in `nvidia-smi` after it has started running.
 
+### Launch Arguments
+
+If a game is not using your NVIDIA GPU by default, then it may be worth trying to pass NVIDIA's environment variables in as launch options for the game. For example:
+
+```bash
+__NV_PRIME_RENDER_OFFLOAD=1 __GLX_VENDOR_LIBRARY_NAME=nvidia %command%
+```
+
 ## What GPU do I have?
 
 Usually you can find what kind of GPUs your computer has by running
