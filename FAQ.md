@@ -122,7 +122,7 @@ snap refresh gaming-graphics-core22 --channel <channel>
 
 # How do I use MangoHUD?
 
-*MangoHUD support is still spotty, works best with **native** **OpenGL** games; please do not open issues relating solely to MangoHUD compatibility.*
+*MangoHUD support is still spotty, and works best with **native** **OpenGL** games; please do not open issues relating solely to MangoHUD compatibility.*
 
 ## [Using MangoHUD](https://github.com/flightlessmango/MangoHud#normal-usage)
 
