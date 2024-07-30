@@ -44,6 +44,8 @@ snap run steam
 
 Steam and game-related logs will be displayed in the same terminal window.
 
+Alternatively, log files will be located in `~/snap/steam/common/.local/share/Steam/logs` which you may compress together and upload to a post.
+
 ## Game Logs
 
 To create a file with the output of a specific game, add the following to a game's [Launch Options](#launch-options):
