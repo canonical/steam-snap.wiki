@@ -44,9 +44,7 @@ snap run steam
 
 Steam and game-related logs will be displayed in the same terminal window.
 
-**
-The most detailed logs can be gathered by compressing the logs found in `~/snap/steam/common/.local/share/Steam/logs` and providing the archive.
-**
+**The most detailed logs can be gathered by compressing the logs found in `~/snap/steam/common/.local/share/Steam/logs` and providing the archive.**
 
 ## Game Logs
 
