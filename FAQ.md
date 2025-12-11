@@ -6,6 +6,8 @@ __Native__: a *native* game is a game that runs on Linux *without any* compatibi
 
 # What games can I play?
 
+In general, the Steam Snap aims to replicate the same functionality of the Steam deb.
+
 [Steam Deck verified games][4] are verified by Valve to work on the Steam Deck (Linux-based) and should work on desktop Linux distributions.
 
 [ProtonDB][3] is a great resource for finding community information about specific games and their playability.
