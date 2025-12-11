@@ -53,6 +53,14 @@ mkdir -p ~/snap/steam/common/.steam/root/compatibilitytools.d
   - For example, [proton-ge](https://github.com/GloriousEggroll/proton-ge-custom)
 4. Run Steam, and you should be able to select your custom version from the Proton version dropdown like normal
 
+# How do I add external libraries or games?
+
+The default install directory will be listed as `/var/lib/modules`, which actually points to `~/snap/steam/common/.local/share/steam`.
+
+You can add external storage libraries as you normally would through Steam settings > Storage, but the snap is restricted to libraries located in `~`, `/media`, `/run/media`, or `/mnt`.
+
+This same restriction applies to adding non-Steam games.
+
 # How do I use my dedicated GPU?
 
 ## NVIDIA
