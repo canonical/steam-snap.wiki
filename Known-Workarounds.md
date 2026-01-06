@@ -35,7 +35,7 @@ You should be able to start Factorio now! *If Factorio asks to reset the config 
 
 The Paradox launcher and games sometimes have different methods of determining the user's home directory to store configuration files, resulting in configurations from the launcher not being reflected in games. You can fix this by manually linking the appropriate configuration directories to the correct directory in the snap.
 
-Running the following script will copy config files from `$HOME/.local/share/Paradox Interactive` (the "incorrect" directory) to `$HOME/snap/steam/common/.local/share/Paradox Interactive` (the "correct" directory), and link the directories to so they share the same data:
+Running the following script will copy config files from `$HOME/.local/share/Paradox Interactive` (the "incorrect" directory) to `$HOME/snap/steam/common/.local/share/Paradox Interactive` (the "correct" directory), and links the directories to so they share the same data:
 ```bash
 #!/bin/bash
 
