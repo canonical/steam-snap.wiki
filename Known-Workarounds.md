@@ -1,4 +1,4 @@
-Known workarounds for various games that may have trouble running in a snap environment. *Take care when applying these fixes, as they often require manually running shell commands.*
+Known workarounds for various games that may have trouble running in a snap environment. *Take care when applying these fixes, as they often require manually running potentially destructive shell commands.*
 
 # [Deus Ex: Revision](https://store.steampowered.com/app/397550/Deus_Ex_Revision/)
 
