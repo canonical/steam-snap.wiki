@@ -7,7 +7,9 @@ Known workarounds for various games that may have trouble running in a snap envi
 This "game" is actually a mod over [Deus Ex](https://store.steampowered.com/app/6910/Deus_Ex_Game_of_the_Year_Edition/), you **must** have the base [Deus Ex GOTY](https://store.steampowered.com/app/6910/Deus_Ex_Game_of_the_Year_Edition/) game installed *as well as* Deus Ex: Revision for it to work.
 
 # [Factorio](https://store.steampowered.com/app/427520/Factorio/)
-*Source: https://wiki.factorio.com/Application_directory<sup>[1](https://github.com/canonical/steam-snap/discussions/91#discussioncomment-5398406)</sup>*  
+*Source: https://github.com/canonical/steam-snap/discussions/91#discussioncomment-5398406*  
+*Further context: https://wiki.factorio.com/Application_directory*
+
 Factorio will try to write to `~/.factorio` to save game data, but this isn't allowed for Snaps. Follow these steps to fix this:
 
 1. Open `~/snap/steam/common/.steam/steam/steamapps/common/Factorio/config-path.cfg`
