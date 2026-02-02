@@ -122,12 +122,12 @@ You may also (but usually shouldn't) need to install the `steam-devices` deb pac
 
 # How do I use a different mesa/graphics version?
 
-The Snap relies on the [gaming-graphics-core22 Snap][gaminggraphics] for graphics packages (see `snap connections steam`). You may switch [gaming-graphics-core22][gaminggraphics] to a different channel to use different versions of mesa and other graphics libraries.
+The Snap relies on the [gaming-graphics-core24 Snap][gaminggraphics] for graphics packages (see `snap connections steam`). You may switch [gaming-graphics-core24][gaminggraphics] to a different channel to use different versions of mesa and other graphics libraries.
 
 Currently, the channels are `oibaf-latest` (bleeding edge), `kisak-fresh` (new, but stable), and `kisak-turtle` (most stable). Switch between them with the following:
 
 ```shell
-snap refresh gaming-graphics-core22 --channel <channel>
+snap refresh gaming-graphics-core24 --channel <channel>
 ```
 
 # How do I use MangoHUD?
