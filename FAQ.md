@@ -55,7 +55,11 @@ mkdir -p ~/snap/steam/common/.steam/root/compatibilitytools.d
 
 # How do I add external libraries or games?
 
-The default install directory will be listed as `/var/lib/modules`, which actually points to `~/snap/steam/common/.local/share/steam`.
+The default install directory could be misleadingly listed as `/usr/lib/modules`, but this actually points to `~/snap/steam/common/.local/share/steam`.
+
+You can verify the actual install directory by going to `Settings > Storage` and noting the full path listed:
+
+<img width="50%" alt="Screenshot from 2026-02-17 13-31-03" src="https://github.com/user-attachments/assets/5f256eaa-375e-4396-a25b-7e716371d465" />
 
 You can add external storage libraries as you normally would through Steam settings > Storage, but the snap is restricted to libraries located in `~`, `/media`, `/run/media`, or `/mnt`.
 
