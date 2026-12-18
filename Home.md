@@ -1,4 +1,4 @@
 > [!NOTE]
 > The documentation for the Steam snap has been migrated from this wiki.
 > 
-> Please now refer to [the official Steam snap documentation](https://documentation.ubuntu.com/steam/) .
+> Please now refer to [the official Steam snap documentation](https://wiki.ubuntu.com/Steam_snap) .
